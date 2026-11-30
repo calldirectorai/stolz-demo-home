@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://calldirectorai.github.io/stolz-demo-home/insurance/</loc>
+    <lastmod>2026-11-30T05:27:52.464Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://calldirectorai.github.io/stolz-demo-home/contact/</loc>
     <lastmod>2026-11-30T05:27:46.933Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -13,11 +18,6 @@
   <url>
     <loc>https://calldirectorai.github.io/stolz-demo-home/</loc>
     <lastmod>2026-11-30T05:27:35.971Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://calldirectorai.github.io/stolz-demo-home/insurance/</loc>
-    <lastmod>2026-11-30T05:27:21.258Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
