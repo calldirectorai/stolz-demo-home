@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://calldirectorai.github.io/stolz-demo-home/</loc>
-    <lastmod>2026-11-20T15:00:11.742Z</lastmod>
+    <lastmod>2026-11-30T05:27:35.971Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://calldirectorai.github.io/stolz-demo-home/about/</loc>
+    <lastmod>2026-11-30T05:27:21.330Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://calldirectorai.github.io/stolz-demo-home/insurance/</loc>
+    <lastmod>2026-11-30T05:27:21.258Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://calldirectorai.github.io/stolz-demo-home/contact/</loc>
     <lastmod>2026-11-20T14:40:49.071Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://calldirectorai.github.io/stolz-demo-home/insurance/</loc>
-    <lastmod>2026-11-20T14:40:38.654Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://calldirectorai.github.io/stolz-demo-home/about/</loc>
-    <lastmod>2026-11-20T14:40:28.642Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
